@@ -14,7 +14,14 @@ int main() {
         
         for(int a = 1,j = 1;j <= 2*i - 1;j++)
         {
-            printf("%d ",a++);
+            if(j < i)
+            {
+                printf("%d ",a++);
+            }
+            else if(j >= i)
+            {
+                printf("%d ",a--);
+            }
         }
         printf("\n");
     }
