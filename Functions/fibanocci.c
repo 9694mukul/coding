@@ -10,7 +10,11 @@ int fib(int n)
 
 int main()
 {
-    int i, n=10;
+    int i,n;
+    printf("Enter the index upto which you want the series: ");
+    scanf("%d",&n);
     for (int i = 0; i < n; i++)
-    printf("%d ",fib(i));
+    {
+        printf("%d ",fib(i));
+    }
 }
