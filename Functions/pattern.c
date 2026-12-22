@@ -24,7 +24,7 @@ void print(char ch, int n)
 {
     if (n <= 0)
         return;
-    printf("%c", ch);
+    printf("%c ", ch);
     print(ch, n - 1);
 }
 
@@ -38,8 +38,10 @@ void pyramid(int row, int n)
     pyramid(row + 1, n);
 }
 
+
 int main()
 {
     pyramid(1, 10);
+    //print('1',20);
     return 0;
 }
