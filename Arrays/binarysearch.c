@@ -6,11 +6,12 @@ int main() {
     printf("Enter the size of array: ");
     scanf("%d",&n);
 
-    int a[n];
+    int a[n], index[n];
 
     for(int i = 0;i < n;i++)
     {
         scanf("%d",&a[i]);
+        index[i] = i;
     }
 
     //bubble sort
@@ -25,6 +26,10 @@ int main() {
                 int temp = a[j];
                 a[j] = a[j + 1];
                 a[j + 1] = temp;
+
+                int temp2 = index[j];
+                index[j] = index[j + 1];
+                index[j +1] = temp2;
                 swap = 1;
             }
         }
@@ -44,7 +49,7 @@ int main() {
 
         if(a[mid] == key)
         {
-            printf("\nElement found!");
+            printf("\nElement found at index %d ! ",index[mid]);
             break;
         }
         else if(a[mid] < key)
