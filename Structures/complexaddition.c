@@ -6,11 +6,11 @@ struct complex
     int img;
 };
 
-struct complex addition(struct complex num1,struct complex num2)
+struct complex addition(struct complex *num1,struct complex *num2)
 {
     struct complex add;
-    add.real = num1.real + num2.real;
-    add.img = num1.img + num2.img;
+    add.real = num1->real + num2->real;
+    add.img = num1->img + num2->img;
     return add;
 }
 
@@ -26,7 +26,7 @@ int main() {
     scanf("%d",&num2.real);
     scanf("%d",&num2.img);
 
-    result = addition(num1 , num2);
+    result = addition(&num1 , &num2);
 
     printf("Result = %d + i%d",result.real,result.img);
 }
